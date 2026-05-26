@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cambridge English Results 2025–26 | Orchids – The International School</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1C3557;
+    --steel: #2E6DA4;
+    --ice: #EAF2FB;
+    --gold: #C9A84C;
+    --green: #2A7A4B;
+    --green-bg: #EBF5F0;
+    --red: #B53030;
+    --red-bg: #FAEBEB;
+    --blue: #185FA5;
+    --blue-bg: #E6F0FB;
+    --amber: #B07A1A;
+    --amber-bg: #FDF4E3;
+    --grey: #64748B;
+    --lgrey: #E2E8F0;
+    --bg: #F7F9FC;
+    --white: #FFFFFF;
+    --text: #1A1A2E;
+    --text-muted: #64748B;
+    --border: rgba(0,0,0,0.08);
+    --shadow: 0 1px 4px rgba(0,0,0,0.06), 0 4px 16px rgba(0,0,0,0.04);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    background: var(--navy);
+    padding: 1.5rem 1.25rem 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .header-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  .header-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.35rem;
+    color: #fff;
+    line-height: 1.3;
+  }
+  .header-sub {
+    font-size: 0.75rem;
+    color: rgba(255,255,255,0.55);
+    margin-top: 2px;
+    font-weight: 300;
+  }
+  .tea-badge {
+    background: rgba(255,255,255,0.1);
+    border: 0.5px solid rgba(255,255,255,0.2);
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 0.7rem;
+    color: rgba(255,255,255,0.7);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  /* ── NAV TABS ── */
+  .nav-scroll {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+  .nav-scroll::-webkit-scrollbar { display: none; }
+  .nav-btn {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 0.5px solid rgba(255,255,255,0.2);
+    background: transparent;
+    color: rgba(255,255,255,0.6);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all .2s;
+    flex-shrink: 0;
+  }
+  .nav-btn:hover { color: #fff; border-color: rgba(255,255,255,0.4); }
+  .nav-btn.active {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--navy);
+  }
+
+  /* ── MAIN CONTENT ── */
+  .content {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 1.25rem 1rem 3rem;
+  }
+
+  .panel { display: none; }
+  .panel.active { display: block; }
+
+  /* ── STAT GRID ── */
+  .stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 1.25rem;
+  }
+  .stat-card {
+    background: var(--white);
+    border-radius: 12px;
+    border: 0.5px solid var(--border);
+    padding: 1rem;
+    box-shadow: var(--shadow);
+  }
+  .stat-label {
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .stat-val {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2rem;
+    color: var(--navy);
+    line-height: 1.1;
+  }
+  .stat-note {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    margin-top: 3px;
+  }
+
+  /* ── CARD ── */
+  .card {
+    background: var(--white);
+    border-radius: 12px;
+    border: 0.5px solid var(--border);
+    padding: 1.1rem 1.1rem;
+    box-shadow: var(--shadow);
+    margin-bottom: 1rem;
+  }
+  .card-title {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin-bottom: 0.75rem;
+  }
+
+  /* ── LEVEL HEADER ── */
+  .level-header {
+    background: var(--navy);
+    border-radius: 12px;
+    padding: 1.1rem 1.1rem;
+    margin-bottom: 1rem;
+    box-shadow: var(--shadow);
+  }
+  .level-name {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.4rem;
+    color: #fff;
+    margin-bottom: 2px;
+  }
+  .level-meta {
+    font-size: 0.75rem;
+    color: rgba(255,255,255,0.55);
+  }
+  .level-pills {
+    display: flex;
+    gap: 6px;
+    margin-top: 0.6rem;
+    flex-wrap: wrap;
+  }
+  .pill {
+    font-size: 0.68rem;
+    font-weight: 500;
+    padding: 3px 9px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.12);
+    color: rgba(255,255,255,0.75);
+    border: 0.5px solid rgba(255,255,255,0.18);
+  }
+
+  /* ── SKILL TABS ── */
+  .skill-tabs {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 0.85rem;
+    flex-wrap: wrap;
+  }
+  .skill-btn {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 500;
+    padding: 5px 12px;
+    border-radius: 20px;
+    border: 0.5px solid var(--lgrey);
+    background: transparent;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: all .15s;
+  }
+  .skill-btn.active {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: #fff;
+  }
+
+  /* ── BAR CHART ── */
+  .bar-section { margin-bottom: 0.5rem; }
+  .bar-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .bar-branch {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    width: 82px;
+    text-align: right;
+    flex-shrink: 0;
+    line-height: 1.3;
+  }
+  .bar-track {
+    flex: 1;
+    height: 24px;
+    background: var(--bg);
+    border-radius: 5px;
+    position: relative;
+    overflow: visible;
+    border: 0.5px solid var(--lgrey);
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 4px;
+    position: relative;
+    min-width: 4px;
+    transition: width .4s cubic-bezier(.4,0,.2,1);
+  }
+  .bar-val-label {
+    position: absolute;
+    right: -38px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 0.72rem;
+    font-weight: 600;
+    width: 36px;
+  }
+  .bm-marker {
+    position: absolute;
+    top: -4px;
+    height: calc(100% + 8px);
+    width: 2px;
+    z-index: 3;
+  }
+  .bm-label {
+    position: absolute;
+    top: -18px;
+    font-size: 0.6rem;
+    font-weight: 600;
+    white-space: nowrap;
+    transform: translateX(-50%);
+  }
+
+  .bm-legend {
+    display: flex;
+    gap: 14px;
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    margin: 0.6rem 0 0.25rem 90px;
+    flex-wrap: wrap;
+  }
+  .bm-legend span { display: flex; align-items: center; gap: 5px; }
+  .bm-swatch { width: 18px; height: 2px; border-radius: 1px; flex-shrink: 0; }
+
+  .color-key {
+    display: flex;
+    gap: 12px;
+    font-size: 0.68rem;
+    color: var(--text-muted);
+    margin-bottom: 0.85rem;
+    flex-wrap: wrap;
+  }
+  .color-key span { display: flex; align-items: center; gap: 4px; }
+  .key-sq { width: 9px; height: 9px; border-radius: 2px; flex-shrink: 0; }
+
+  /* ── SUMMARY TABLE ── */
+  .tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-bottom: 0.25rem; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.72rem; }
+  th {
+    background: var(--navy);
+    color: rgba(255,255,255,0.8);
+    font-weight: 500;
+    padding: 7px 8px;
+    text-align: center;
+    white-space: nowrap;
+    font-size: 0.68rem;
+  }
+  th:first-child { text-align: left; border-radius: 6px 0 0 0; }
+  th:last-child { border-radius: 0 6px 0 0; }
+  td { padding: 7px 8px; border-bottom: 0.5px solid var(--lgrey); text-align: center; }
+  td:first-child { text-align: left; font-weight: 500; }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: var(--bg); }
+  .bm-row td { background: var(--ice) !important; font-style: italic; color: var(--steel); font-weight: 500; font-size: 0.68rem; }
+  .up { color: var(--green); font-weight: 600; }
+  .dn { color: var(--red); font-weight: 600; }
+
+  /* ── GRADE GRID ── */
+  .grade-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 0.75rem;
+  }
+  .grade-card {
+    background: var(--bg);
+    border-radius: 8px;
+    border: 0.5px solid var(--lgrey);
+    padding: 0.75rem;
+  }
+  .gc-branch { font-size: 0.72rem; font-weight: 600; color: var(--navy); margin-bottom: 0.5rem; }
+  .gc-row { display: flex; justify-content: space-between; font-size: 0.7rem; padding: 2px 0; color: var(--text-muted); }
+  .ga { color: var(--green); font-weight: 600; }
+  .gb { color: var(--blue); font-weight: 600; }
+  .gf { color: var(--red); }
+
+  /* ── INSIGHT ── */
+  .insight {
+    background: linear-gradient(135deg, var(--navy) 0%, #2E4A6A 100%);
+    border-radius: 10px;
+    padding: 0.9rem 1rem;
+    margin-top: 0.75rem;
+  }
+  .insight-label {
+    font-size: 0.65rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--gold);
+    margin-bottom: 5px;
+  }
+  .insight p {
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.82);
+    line-height: 1.65;
+  }
+
+  /* ── OVERVIEW TABLE ── */
+  .ov-table-wrap { overflow-x: auto; }
+  .ov-cell-yes { color: var(--navy); font-weight: 600; }
+  .ov-cell-no { color: var(--lgrey); }
+
+  /* ── MINI STAT ROW ── */
+  .mini-stats { display: flex; gap: 8px; margin-bottom: 1rem; flex-wrap: wrap; }
+  .mini-stat {
+    background: var(--white);
+    border: 0.5px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 12px;
+    flex: 1;
+    min-width: 80px;
+    box-shadow: var(--shadow);
+  }
+  .mini-stat .ml { font-size: 0.65rem; color: var(--text-muted); font-weight: 500; margin-bottom: 2px; }
+  .mini-stat .mv { font-size: 1.1rem; font-weight: 600; color: var(--navy); }
+
+  /* ── FOOTER ── */
+  .footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    font-size: 0.68rem;
+    color: var(--text-muted);
+    border-top: 0.5px solid var(--lgrey);
+    margin-top: 1rem;
+  }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-top">
+    <div>
+      <div class="header-title">Cambridge English Results</div>
+      <div class="header-sub">Orchids – The International School, Bangalore &nbsp;·&nbsp; 2025–26</div>
+    </div>
+    <div class="tea-badge">The English Advantage</div>
+  </div>
+  <nav class="nav-scroll" aria-label="Exam level navigation">
+    <button class="nav-btn active" onclick="show('overview',this)">Overview</button>
+    <button class="nav-btn" onclick="show('starters',this)">Starters</button>
+    <button class="nav-btn" onclick="show('movers',this)">Movers</button>
+    <button class="nav-btn" onclick="show('flyers',this)">Flyers</button>
+    <button class="nav-btn" onclick="show('key',this)">A2 Key</button>
+    <button class="nav-btn" onclick="show('prelim',this)">B1 Prelim</button>
+    <button class="nav-btn" onclick="show('b2',this)">B2 First</button>
+  </nav>
+</header>
+
+<main class="content">
+
+<!-- ══ OVERVIEW ══ -->
+<section id="overview" class="panel active">
+  <div class="stat-grid">
+    <div class="stat-card">
+      <div class="stat-label">Students assessed</div>
+      <div class="stat-val">288</div>
+      <div class="stat-note">across 6 Cambridge levels</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">School branches</div>
+      <div class="stat-val">5</div>
+      <div class="stat-note">Bangalore network</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Speaking Shield 5</div>
+      <div class="stat-val" style="color:var(--green)">100%</div>
+      <div class="stat-note">Starters & Flyers — all branches</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Sarjapur A2 Key</div>
+      <div class="stat-val" style="color:var(--green)">65%</div>
+      <div class="stat-note">Grade A — network high</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Students per level</div>
+    <div class="ov-table-wrap">
+    <table aria-label="Students per level and branch">
+      <thead><tr><th>Level</th><th>CEFR</th><th>Students</th><th>Kadu</th><th>Maj</th><th>MR</th><th>Sarj</th><th>WF</th></tr></thead>
+      <tbody>
+        <tr><td>Starters</td><td>Pre-A1</td><td>66</td><td class="ov-cell-yes">8</td><td class="ov-cell-yes">5</td><td class="ov-cell-yes">22</td><td class="ov-cell-yes">16</td><td class="ov-cell-yes">15</td></tr>
+        <tr><td>Movers</td><td>A1</td><td>120</td><td class="ov-cell-yes">19</td><td class="ov-cell-yes">10</td><td class="ov-cell-yes">33</td><td class="ov-cell-yes">25</td><td class="ov-cell-yes">33</td></tr>
+        <tr><td>Flyers</td><td>A2</td><td>33</td><td class="ov-cell-no">—</td><td class="ov-cell-no">—</td><td class="ov-cell-yes">12</td><td class="ov-cell-yes">7</td><td class="ov-cell-yes">14</td></tr>
+        <tr><td>A2 Key</td><td>A2</td><td>47</td><td class="ov-cell-yes">7</td><td class="ov-cell-yes">12</td><td class="ov-cell-yes">11</td><td class="ov-cell-yes">17</td><td class="ov-cell-no">—</td></tr>
+        <tr><td>B1 Prelim</td><td>B1</td><td>13</td><td class="ov-cell-no">—</td><td class="ov-cell-no">—</td><td class="ov-cell-yes">9</td><td class="ov-cell-yes">4</td><td class="ov-cell-no">—</td></tr>
+        <tr><td>B2 First</td><td>B2</td><td>9</td><td class="ov-cell-no">—</td><td class="ov-cell-no">—</td><td class="ov-cell-yes">9</td><td class="ov-cell-no">—</td><td class="ov-cell-no">—</td></tr>
+        <tr style="background:var(--ice)"><td style="font-weight:600">Total</td><td></td><td style="font-weight:600">288</td><td colspan="5"></td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div style="font-size:0.68rem;color:var(--text-muted);margin-top:8px">Kadu = Kadugodi · Maj = Majestic · MR = Mysore Road · Sarj = Sarjapur · WF = Whitefield</div>
+  </div>
+
+  <div class="insight">
+    <div class="insight-label">Network summary</div>
+    <p>Speaking is the programme's standout strength — 100% Shield 5 across all YLE branches. Mysore Road is the only branch offering all 6 levels, including B1 Preliminary and B2 First. Sarjapur leads the network in A2 Key outcomes. Reading &amp; Writing is the shared development priority across branches and levels.</p>
+  </div>
+</section>
+
+<!-- ══ STARTERS ══ -->
+<section id="starters" class="panel">
+  <div class="level-header">
+    <div class="level-name">Pre-A1 Starters</div>
+    <div class="level-meta">66 students · 5 branches · 2026 Cambridge benchmarks</div>
+    <div class="level-pills">
+      <span class="pill">Kadugodi n=8</span>
+      <span class="pill">Majestic n=5</span>
+      <span class="pill">Mysore Road n=22</span>
+      <span class="pill">Sarjapur n=16</span>
+      <span class="pill">Whitefield n=15</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="skill-tabs">
+      <button class="skill-btn active" onclick="yleSkill('st','rw',this)">Reading &amp; Writing</button>
+      <button class="skill-btn" onclick="yleSkill('st','l',this)">Listening</button>
+      <button class="skill-btn" onclick="yleSkill('st','s',this)">Speaking</button>
+    </div>
+    <div class="color-key">
+      <span><span class="key-sq" style="background:var(--green)"></span>Above World</span>
+      <span><span class="key-sq" style="background:var(--blue)"></span>Above India</span>
+      <span><span class="key-sq" style="background:var(--red)"></span>Below India</span>
+    </div>
+    <div id="st-bars"></div>
+    <div class="bm-legend" id="st-bm-legend"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">All skills summary</div>
+    <div class="tbl-wrap">
+    <table aria-label="Starters results summary">
+      <thead><tr><th>Branch</th><th>n</th><th>R&amp;W ↑5</th><th>vs IN</th><th>Listen ↑5</th><th>vs IN</th><th>Speak ↑5</th><th>vs IN</th></tr></thead>
+      <tbody>
+        <tr><td>Kadugodi</td><td>8</td><td>50%</td><td class="dn">−2pp</td><td>62%</td><td class="dn">−3pp</td><td>100%</td><td class="up">+4pp</td></tr>
+        <tr><td>Majestic</td><td>5</td><td>20%</td><td class="dn">−32pp</td><td>60%</td><td class="dn">−5pp</td><td>100%</td><td class="up">+4pp</td></tr>
+        <tr><td>Mysore Road</td><td>22</td><td>64%</td><td class="up">+12pp</td><td>95%</td><td class="up">+30pp</td><td>100%</td><td class="up">+4pp</td></tr>
+        <tr><td>Sarjapur</td><td>16</td><td>62%</td><td class="up">+10pp</td><td>81%</td><td class="up">+16pp</td><td>100%</td><td class="up">+4pp</td></tr>
+        <tr><td>Whitefield</td><td>15</td><td>40%</td><td class="dn">−12pp</td><td>67%</td><td class="up">+2pp</td><td>100%</td><td class="up">+4pp</td></tr>
+        <tr class="bm-row"><td colspan="2">India 2026 bm</td><td>52%</td><td></td><td>65%</td><td></td><td>96%</td><td></td></tr>
+        <tr class="bm-row"><td colspan="2">World 2026 bm</td><td>52%</td><td></td><td>65%</td><td></td><td>85%</td><td></td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+
+  <div class="insight">
+    <div class="insight-label">Key insight</div>
+    <p>All 5 branches achieve 100% Speaking Shield 5 — above both India (96%) and World (85%) benchmarks. Mysore Road leads in Reading &amp; Writing (64%, +12pp) and Listening (95%, +30pp). Majestic's Reading &amp; Writing (20%) is 32 percentage points below the India benchmark and is the network's most significant development priority at this level.</p>
+  </div>
+</section>
+
+<!-- ══ MOVERS ══ -->
+<section id="movers" class="panel">
+  <div class="level-header">
+    <div class="level-name">A1 Movers</div>
+    <div class="level-meta">120 students · 5 branches · 2026 Cambridge benchmarks</div>
+    <div class="level-pills">
+      <span class="pill">Kadugodi n=19</span>
+      <span class="pill">Majestic n=10</span>
+      <span class="pill">Mysore Road n=33</span>
+      <span class="pill">Sarjapur n=25</span>
+      <span class="pill">Whitefield n=33</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="skill-tabs">
+      <button class="skill-btn active" onclick="yleSkill('mv','rw',this)">Reading &amp; Writing</button>
+      <button class="skill-btn" onclick="yleSkill('mv','l',this)">Listening</button>
+      <button class="skill-btn" onclick="yleSkill('mv','s',this)">Speaking</button>
+    </div>
+    <div class="color-key">
+      <span><span class="key-sq" style="background:var(--green)"></span>Above World</span>
+      <span><span class="key-sq" style="background:var(--blue)"></span>Above India</span>
+      <span><span class="key-sq" style="background:var(--red)"></span>Below India</span>
+    </div>
+    <div id="mv-bars"></div>
+    <div class="bm-legend" id="mv-bm-legend"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">All skills summary</div>
+    <div class="tbl-wrap">
+    <table aria-label="Movers results summary">
+      <thead><tr><th>Branch</th><th>n</th><th>R&amp;W ↑5</th><th>vs IN</th><th>Listen ↑5</th><th>vs IN</th><th>Speak ↑5</th><th>vs IN</th></tr></thead>
+      <tbody>
+        <tr><td>Kadugodi</td><td>19</td><td>58%</td><td class="up">+20pp</td><td>74%</td><td class="up">+12pp</td><td>100%</td><td class="up">+8pp</td></tr>
+        <tr><td>Majestic</td><td>10</td><td>20%</td><td class="dn">−18pp</td><td>80%</td><td class="up">+18pp</td><td>100%</td><td class="up">+8pp</td></tr>
+        <tr><td>Mysore Road</td><td>33</td><td>42%</td><td class="up">+4pp</td><td>76%</td><td class="up">+14pp</td><td>100%</td><td class="up">+8pp</td></tr>
+        <tr><td>Sarjapur</td><td>25</td><td>72%</td><td class="up">+34pp</td><td>88%</td><td class="up">+26pp</td><td>100%</td><td class="up">+8pp</td></tr>
+        <tr><td>Whitefield</td><td>33</td><td>52%</td><td class="up">+14pp</td><td>55%</td><td class="dn">−7pp</td><td>94%</td><td class="up">+2pp</td></tr>
+        <tr class="bm-row"><td colspan="2">India 2026 bm</td><td>38%</td><td></td><td>62%</td><td></td><td>92%</td><td></td></tr>
+        <tr class="bm-row"><td colspan="2">World 2026 bm</td><td>36%</td><td></td><td>60%</td><td></td><td>81%</td><td></td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+
+  <div class="insight">
+    <div class="insight-label">Key insight</div>
+    <p>Sarjapur leads the network at Movers — 72% Reading &amp; Writing (+34pp), 88% Listening (+26pp), 100% Speaking. Majestic's Reading &amp; Writing (20%, −18pp) repeats its Starters pattern — a consistent branch-level gap requiring targeted support. Whitefield's Listening (55%) is the only Listening result below India benchmark in the network.</p>
+  </div>
+</section>
+
+<!-- ══ FLYERS ══ -->
+<section id="flyers" class="panel">
+  <div class="level-header">
+    <div class="level-name">A2 Flyers</div>
+    <div class="level-meta">33 students · 3 branches · 2026 Cambridge benchmarks</div>
+    <div class="level-pills">
+      <span class="pill">Mysore Road n=12</span>
+      <span class="pill">Sarjapur n=7</span>
+      <span class="pill">Whitefield n=14</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="skill-tabs">
+      <button class="skill-btn active" onclick="yleSkill('fl','rw',this)">Reading &amp; Writing</button>
+      <button class="skill-btn" onclick="yleSkill('fl','l',this)">Listening</button>
+      <button class="skill-btn" onclick="yleSkill('fl','s',this)">Speaking</button>
+    </div>
+    <div class="color-key">
+      <span><span class="key-sq" style="background:var(--green)"></span>Above World</span>
+      <span><span class="key-sq" style="background:var(--blue)"></span>Above India</span>
+      <span><span class="key-sq" style="background:var(--red)"></span>Below India</span>
+    </div>
+    <div id="fl-bars"></div>
+    <div class="bm-legend" id="fl-bm-legend"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">All skills summary</div>
+    <div class="tbl-wrap">
+    <table aria-label="Flyers results summary">
+      <thead><tr><th>Branch</th><th>n</th><th>R&amp;W ↑5</th><th>vs IN</th><th>Listen ↑5</th><th>vs IN</th><th>Speak ↑5</th><th>vs IN</th></tr></thead>
+      <tbody>
+        <tr><td>Mysore Road</td><td>12</td><td>42%</td><td class="up">+9pp</td><td>83%</td><td class="up">+40pp</td><td>100%</td><td class="up">+6pp</td></tr>
+        <tr><td>Sarjapur</td><td>7</td><td>29%</td><td class="dn">−4pp</td><td>29%</td><td class="dn">−14pp</td><td>100%</td><td class="up">+6pp</td></tr>
+        <tr><td>Whitefield</td><td>14</td><td>21%</td><td class="dn">−12pp</td><td>50%</td><td class="up">+7pp</td><td>100%</td><td class="up">+6pp</td></tr>
+        <tr class="bm-row"><td colspan="2">India 2026 bm</td><td>33%</td><td></td><td>43%</td><td></td><td>94%</td><td></td></tr>
+        <tr class="bm-row"><td colspan="2">World 2026 bm</td><td>26%</td><td></td><td>38%</td><td></td><td>81%</td><td></td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+
+  <div class="insight">
+    <div class="insight-label">Key insight</div>
+    <p>All 3 branches achieve 100% Speaking Shield 5 — exceeding the World benchmark (81%). Mysore Road's Listening (83%, +40pp vs India) is the single strongest result in the entire dataset. Reading &amp; Writing remains the development priority at Sarjapur and Whitefield.</p>
+  </div>
+</section>
+
+<!-- ══ A2 KEY ══ -->
+<section id="key" class="panel">
+  <div class="level-header">
+    <div class="level-name">A2 Key for Schools</div>
+    <div class="level-meta">47 students · 4 branches · Cambridge English Scale (CES) scores</div>
+    <div class="level-pills">
+      <span class="pill">Kadugodi n=7</span>
+      <span class="pill">Majestic n=12</span>
+      <span class="pill">Mysore Road n=11</span>
+      <span class="pill">Sarjapur n=17</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="skill-tabs">
+      <button class="skill-btn active" onclick="mainSkill('ky','Reading',this)">Reading</button>
+      <button class="skill-btn" onclick="mainSkill('ky','Writing',this)">Writing</button>
+      <button class="skill-btn" onclick="mainSkill('ky','Listening',this)">Listening</button>
+      <button class="skill-btn" onclick="mainSkill('ky','Speaking',this)">Speaking</button>
+    </div>
+    <div class="color-key">
+      <span><span class="key-sq" style="background:var(--green)"></span>Above World</span>
+      <span><span class="key-sq" style="background:var(--blue)"></span>Above India</span>
+      <span><span class="key-sq" style="background:var(--red)"></span>Below India</span>
+    </div>
+    <div id="ky-bars"></div>
+    <div class="bm-legend" id="ky-bm-legend"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Grade distribution</div>
+    <div class="grade-grid">
+      <div class="grade-card">
+        <div class="gc-branch">Kadugodi (n=7)</div>
+        <div class="gc-row"><span>Grade A</span><span class="ga">3 &nbsp;(43%)</span></div>
+        <div class="gc-row"><span>Grade B</span><span class="gb">0</span></div>
+        <div class="gc-row"><span>Grade C</span><span>2</span></div>
+        <div class="gc-row"><span>Below pass</span><span class="gf">2</span></div>
+      </div>
+      <div class="grade-card">
+        <div class="gc-branch">Majestic (n=12)</div>
+        <div class="gc-row"><span>Grade A</span><span class="ga">1 &nbsp;(8%)</span></div>
+        <div class="gc-row"><span>Grade B</span><span class="gb">7 &nbsp;(58%)</span></div>
+        <div class="gc-row"><span>Grade C</span><span>4</span></div>
+        <div class="gc-row"><span>Below pass</span><span class="gf">0</span></div>
+      </div>
+      <div class="grade-card">
+        <div class="gc-branch">Mysore Road (n=11)</div>
+        <div class="gc-row"><span>Grade A</span><span class="ga">4 &nbsp;(36%)</span></div>
+        <div class="gc-row"><span>Grade B</span><span class="gb">5 &nbsp;(45%)</span></div>
+        <div class="gc-row"><span>Grade C</span><span>2</span></div>
+        <div class="gc-row"><span>Below pass</span><span class="gf">0</span></div>
+      </div>
+      <div class="grade-card">
+        <div class="gc-branch">Sarjapur (n=17)</div>
+        <div class="gc-row"><span>Grade A</span><span class="ga">11 &nbsp;(65%)</span></div>
+        <div class="gc-row"><span>Grade B</span><span class="gb">2 &nbsp;(12%)</span></div>
+        <div class="gc-row"><span>Grade C</span><span>3</span></div>
+        <div class="gc-row"><span>Below pass</span><span class="gf">1</span></div>
+      </div>
+    </div>
+    <div style="font-size:0.68rem;color:var(--text-muted)">Grade A = highest · Grade C = pass · Scores on Cambridge English Scale (80–230)</div>
+  </div>
+
+  <div class="insight">
+    <div class="insight-label">Key insight</div>
+    <p>Sarjapur leads with 65% Grade A and mean Speaking of 150 — the maximum score at this level, matched by Kadugodi. All 4 branches exceed India benchmark in Speaking and Listening. Kadugodi Writing (125.4, −13.2pp) is impacted by small cohort size (n=5 valid scores).</p>
+  </div>
+</section>
+
+<!-- ══ B1 PRELIM ══ -->
+<section id="prelim" class="panel">
+  <div class="level-header">
+    <div class="level-name">B1 Preliminary for Schools</div>
+    <div class="level-meta">13 students · Mysore Road &amp; Sarjapur · Cambridge English Scale scores</div>
+    <div class="level-pills">
+      <span class="pill">Mysore Road n=9</span>
+      <span class="pill">Sarjapur n=4</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="skill-tabs">
+      <button class="skill-btn active" onclick="mainSkill('pr','Reading',this)">Reading</button>
+      <button class="skill-btn" onclick="mainSkill('pr','Writing',this)">Writing</button>
+      <button class="skill-btn" onclick="mainSkill('pr','Listening',this)">Listening</button>
+      <button class="skill-btn" onclick="mainSkill('pr','Speaking',this)">Speaking</button>
+    </div>
+    <div class="color-key">
+      <span><span class="key-sq" style="background:var(--green)"></span>Above World</span>
+      <span><span class="key-sq" style="background:var(--blue)"></span>Above India</span>
+      <span><span class="key-sq" style="background:var(--red)"></span>Below India</span>
+    </div>
+    <div id="pr-bars"></div>
+    <div class="bm-legend" id="pr-bm-legend"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Grade distribution</div>
+    <div class="grade-grid">
+      <div class="grade-card">
+        <div class="gc-branch">Mysore Road (n=9)</div>
+        <div class="gc-row"><span>Grade A</span><span class="ga">5 &nbsp;(56%)</span></div>
+        <div class="gc-row"><span>Grade B</span><span class="gb">0</span></div>
+        <div class="gc-row"><span>Grade C</span><span>4</span></div>
+        <div class="gc-row"><span>Pass rate</span><span class="ga">100%</span></div>
+      </div>
+      <div class="grade-card">
+        <div class="gc-branch">Sarjapur (n=4)</div>
+        <div class="gc-row"><span>Grade A</span><span class="ga">3 &nbsp;(75%)</span></div>
+        <div class="gc-row"><span>Grade B</span><span class="gb">1 &nbsp;(25%)</span></div>
+        <div class="gc-row"><span>Grade C</span><span>0</span></div>
+        <div class="gc-row"><span>Pass rate</span><span class="ga">100%</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="insight">
+    <div class="insight-label">Key insight</div>
+    <p>100% pass rate at both branches. Sarjapur's Grade A rate (75%) is exceptional — no Grade C outcomes. Both branches significantly exceed India benchmark in Speaking (+10.5pp and +10.7pp) and Listening (+9–12pp). Writing is the tightest skill, both branches at or within 1 point of benchmark.</p>
+  </div>
+</section>
+
+<!-- ══ B2 FIRST ══ -->
+<section id="b2" class="panel">
+  <div class="level-header">
+    <div class="level-name">B2 First for Schools</div>
+    <div class="level-meta">9 students · Mysore Road only · Cambridge English Scale scores</div>
+    <div class="level-pills">
+      <span class="pill">Mysore Road n=9</span>
+      <span class="pill">Only branch at this level</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="skill-tabs">
+      <button class="skill-btn active" onclick="mainSkill('b2','Reading',this)">Reading</button>
+      <button class="skill-btn" onclick="mainSkill('b2','Use of English',this)">Use of English</button>
+      <button class="skill-btn" onclick="mainSkill('b2','Writing',this)">Writing</button>
+      <button class="skill-btn" onclick="mainSkill('b2','Listening',this)">Listening</button>
+      <button class="skill-btn" onclick="mainSkill('b2','Speaking',this)">Speaking</button>
+    </div>
+    <div class="color-key">
+      <span><span class="key-sq" style="background:var(--green)"></span>Above World</span>
+      <span><span class="key-sq" style="background:var(--blue)"></span>Above India</span>
+      <span><span class="key-sq" style="background:var(--red)"></span>Below India</span>
+    </div>
+    <div id="b2-bars"></div>
+    <div class="bm-legend" id="b2-bm-legend"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Grade distribution — Mysore Road (n=9)</div>
+    <div class="mini-stats">
+      <div class="mini-stat"><div class="ml">Grade A</div><div class="mv" style="color:var(--green)">1</div></div>
+      <div class="mini-stat"><div class="ml">Grade B</div><div class="mv" style="color:var(--blue)">1</div></div>
+      <div class="mini-stat"><div class="ml">Grade C</div><div class="mv">6</div></div>
+      <div class="mini-stat"><div class="ml">Not Reported</div><div class="mv" style="color:var(--red)">1</div></div>
+    </div>
+    <div style="font-size:0.68rem;color:var(--text-muted)">All candidates who completed all components received a pass. B2 First assesses 5 skills including Use of English.</div>
+  </div>
+
+  <div class="insight">
+    <div class="insight-label">Key insight</div>
+    <p>Mysore Road is the only branch offering B2 First — a strong indicator of programme depth. Speaking (181.0, +3.7pp India, +8.9pp World) and Use of English (171.1, +2.3pp India, +5.3pp World) both exceed both benchmarks. Writing (164.7) is effectively at the India benchmark (165.2, −0.5pp).</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  Cambridge English Results 2025–26 &nbsp;·&nbsp; Orchids – The International School, Bangalore<br>
+  Prepared by The English Advantage &nbsp;·&nbsp; Pan-India Authorised Cambridge Exam Centre
+</footer>
+
+<script>
+const YLE = {
+  st: {
+    centres: ['Kadugodi','Majestic','Mysore Road','Sarjapur','Whitefield'],
+    rw: { vals:[50,20,64,62,40], bmI:52, bmW:52 },
+    l:  { vals:[62,60,95,81,67], bmI:65, bmW:65 },
+    s:  { vals:[100,100,100,100,100], bmI:96, bmW:85 }
+  },
+  mv: {
+    centres: ['Kadugodi','Majestic','Mysore Road','Sarjapur','Whitefield'],
+    rw: { vals:[58,20,42,72,52], bmI:38, bmW:36 },
+    l:  { vals:[74,80,76,88,55], bmI:62, bmW:60 },
+    s:  { vals:[100,100,100,100,94], bmI:92, bmW:81 }
+  },
+  fl: {
+    centres: ['Mysore Road','Sarjapur','Whitefield'],
+    rw: { vals:[42,29,21], bmI:33, bmW:26 },
+    l:  { vals:[83,29,50], bmI:43, bmW:38 },
+    s:  { vals:[100,100,100], bmI:94, bmW:81 }
+  }
+};
+
+const MAIN = {
+  ky: {
+    centres: ['Kadugodi','Majestic','Mysore Road','Sarjapur'],
+    Reading:   { vals:[130.4,121.3,130.0,134.2], bmI:126.4, bmW:125.7 },
+    Writing:   { vals:[125.4,138.6,140.5,136.9], bmI:138.6, bmW:136.2 },
+    Listening: { vals:[142.0,130.2,138.7,138.4], bmI:127.3, bmW:127.2 },
+    Speaking:  { vals:[150.0,144.2,146.5,150.0], bmI:139.8, bmW:138.0 }
+  },
+  pr: {
+    centres: ['Mysore Road','Sarjapur'],
+    Reading:   { vals:[150.7,164.2], bmI:148.8, bmW:148.0 },
+    Writing:   { vals:[147.1,146.8], bmI:146.3, bmW:148.0 },
+    Listening: { vals:[159.2,162.0], bmI:150.0, bmW:149.4 },
+    Speaking:  { vals:[168.8,169.0], bmI:158.3, bmW:155.5 }
+  },
+  b2: {
+    centres: ['Mysore Road'],
+    Reading:           { vals:[165.9], bmI:162.7, bmW:165.7 },
+    'Use of English':  { vals:[171.1], bmI:168.8, bmW:165.8 },
+    Writing:           { vals:[164.7], bmI:165.2, bmW:164.0 },
+    Listening:         { vals:[166.5], bmI:163.1, bmW:167.7 },
+    Speaking:          { vals:[181.0], bmI:177.3, bmW:172.1 }
+  }
+};
+
+const activeSk = { st:'rw', mv:'rw', fl:'rw', ky:'Reading', pr:'Reading', b2:'Reading' };
+
+function barCol(v, bmI, bmW) {
+  if (v >= bmW) return '#2A7A4B';
+  if (v >= bmI) return '#185FA5';
+  return '#B53030';
+}
+
+function renderYLE(prefix) {
+  const d = YLE[prefix];
+  const sk = activeSk[prefix];
+  const skd = d[sk];
+  const maxV = Math.max(100, ...skd.vals, skd.bmI, skd.bmW) + 6;
+  let html = '';
+  d.centres.forEach((c, i) => {
+    const v = skd.vals[i];
+    const pct = (v / maxV * 100).toFixed(1);
+    const bmIPct = (skd.bmI / maxV * 100).toFixed(1);
+    const bmWPct = (skd.bmW / maxV * 100).toFixed(1);
+    const col = barCol(v, skd.bmI, skd.bmW);
+    html += `<div class="bar-row">
+      <div class="bar-branch">${c}</div>
+      <div class="bar-track">
+        <div class="bar-fill" style="width:${pct}%;background:${col}">
+          <span class="bar-val-label" style="color:${col}">${v}%</span>
+        </div>
+        <div class="bm-marker" style="left:${bmIPct}%;background:#B53030;opacity:0.85"></div>
+        <div class="bm-marker" style="left:${bmWPct}%;background:#444;opacity:0.7"></div>
+      </div>
+    </div>`;
+  });
+  document.getElementById(prefix + '-bars').innerHTML = html;
+  document.getElementById(prefix + '-bm-legend').innerHTML =
+    `<span><span class="bm-swatch" style="background:#B53030"></span>India benchmark ${skd.bmI}%</span>
+     <span><span class="bm-swatch" style="background:#444"></span>World benchmark ${skd.bmW}%</span>`;
+}
+
+function renderMain(prefix) {
+  const d = MAIN[prefix];
+  const sk = activeSk[prefix];
+  const skd = d[sk];
+  const allV = [...skd.vals, skd.bmI, skd.bmW];
+  const minV = Math.min(...allV) - 12;
+  const maxV = Math.max(...allV) + 12;
+  const range = maxV - minV;
+  let html = '';
+  d.centres.forEach((c, i) => {
+    const v = skd.vals[i];
+    const pct = ((v - minV) / range * 100).toFixed(1);
+    const bmIPct = ((skd.bmI - minV) / range * 100).toFixed(1);
+    const bmWPct = ((skd.bmW - minV) / range * 100).toFixed(1);
+    const col = barCol(v, skd.bmI, skd.bmW);
+    const gap = (v - skd.bmI).toFixed(1);
+    const sign = gap >= 0 ? '+' : '';
+    html += `<div class="bar-row">
+      <div class="bar-branch">${c}</div>
+      <div class="bar-track">
+        <div class="bar-fill" style="width:${pct}%;background:${col}">
+          <span class="bar-val-label" style="color:${col}">${v.toFixed(1)}</span>
+        </div>
+        <div class="bm-marker" style="left:${bmIPct}%;background:#B53030;opacity:0.85"></div>
+        <div class="bm-marker" style="left:${bmWPct}%;background:#444;opacity:0.7"></div>
+      </div>
+    </div>`;
+  });
+  document.getElementById(prefix + '-bars').innerHTML = html;
+  document.getElementById(prefix + '-bm-legend').innerHTML =
+    `<span><span class="bm-swatch" style="background:#B53030"></span>India ${skd.bmI}</span>
+     <span><span class="bm-swatch" style="background:#444"></span>World ${skd.bmW}</span>`;
+}
+
+function yleSkill(prefix, sk, btn) {
+  activeSk[prefix] = sk;
+  btn.closest('.card').querySelectorAll('.skill-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderYLE(prefix);
+}
+
+function mainSkill(prefix, sk, btn) {
+  activeSk[prefix] = sk;
+  btn.closest('.card').querySelectorAll('.skill-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderMain(prefix);
+}
+
+let current = 'overview';
+function show(id, btn) {
+  document.getElementById(current).classList.remove('active');
+  document.getElementById(id).classList.add('active');
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  current = id;
+  if (id === 'starters') renderYLE('st');
+  if (id === 'movers')   renderYLE('mv');
+  if (id === 'flyers')   renderYLE('fl');
+  if (id === 'key')      renderMain('ky');
+  if (id === 'prelim')   renderMain('pr');
+  if (id === 'b2')       renderMain('b2');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+renderYLE('st');
+</script>
+</body>
+</html>
